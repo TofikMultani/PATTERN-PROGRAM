@@ -1,3 +1,13 @@
+/*
+        Pattern_2
+        OUTPUT :
+        1
+        11
+        111
+        1111
+        11111
+ */
+
 import java.util.Scanner;
 
 class Pattern_2
@@ -13,7 +23,7 @@ class Pattern_2
         {
             for(int j=0;j<=i;j++)
             {
-                System.out.print("1");
+                System.out.print("1 ");
             }
             System.out.println();
         }

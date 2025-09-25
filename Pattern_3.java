@@ -1,5 +1,13 @@
-import java.util.Scanner;
+/* Pattern 3
+    OUTPUT :
+    * * * * *
+    * * * *
+    * * *
+    * *
+    *
+*/
 
+import java.util.Scanner;
 class Pattern_3 
 {
     public static void main(String[] args) 

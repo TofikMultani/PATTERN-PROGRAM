@@ -1,3 +1,13 @@
+/* 
+    Pattern 4
+    OUTPUT :
+    *****
+    *****
+    *****
+    *****
+    *****
+*/
+
 import java.util.Scanner;
 class Pattern_4 
 {
@@ -12,7 +22,7 @@ class Pattern_4
         {
             for(int j=1;j<=n;j++)
             {
-                System.out.print("*");
+                System.out.print("* ");
             }   
             System.out.println();
         }

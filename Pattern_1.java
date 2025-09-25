@@ -1,5 +1,14 @@
-import java.util.Scanner;
 
+/*
+    Pattern 1
+    OUTPUT :
+    *
+    *
+    *
+    *
+    *
+*/
+import java.util.Scanner;
 class Pattern_1
 {
     public static void main(String args[])
@@ -11,7 +20,7 @@ class Pattern_1
 
         for(int i=0;i<n;i++)
         {
-            System.out.println("*");
+            System.out.println("* ");
         }
     }
 }

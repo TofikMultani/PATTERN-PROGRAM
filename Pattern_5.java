@@ -1,11 +1,13 @@
  /* 
-     * This program prints the following pattern for n=5
-     *          ****1
-     *          ***2
-     *          **3
-     *          *4
-     *          5
-    */
+     Pattern 5
+     OUTPUT :
+     ****1
+     ***2
+     **3
+     *4
+     5
+
+*/
 import java.util.Scanner;
 class Pattern_5 
 {
@@ -17,17 +19,17 @@ class Pattern_5
         System.out.print("Enter the Number Of Rows :");
         int n = sc.nextInt();
 
-        for(int h=1;h<=n;h++)
+        for(int i=1;i<=n;i++)
 	    {
-	        for(int r=1;r<=n-h+1;r++)
+	        for(int j=1;j<=n-i+1;j++)
 	        {
-	            if(r==n-h+1)
+	            if(j==n-i+1)
 	            {
-	                System.out.println(h);
+	                System.out.println(i + " ");
 	            }
 	            else 
 	            {
-	                System.out.print("*");
+	                System.out.print("* ");
 	            }
 	            System.out.print("");
 	        }
